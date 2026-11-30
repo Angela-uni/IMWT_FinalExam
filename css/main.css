@@ -190,15 +190,11 @@ body {
 }
 
 .navbar {
-    background-color: var(--text-color)
+    background-color: var(--text-color);
 }
 
 a {
     color: var(--secondary-color);
-    text-decoration: none;
-}
-
-a:link {
     text-decoration: none;
 }
 
@@ -281,18 +277,8 @@ body.theme-future .dropdown-menu .dropdown-item:hover {
     object-fit: cover;
 }
 
-/* immagine della singola pagina location */
-.location-img {
-    display: block;
-    width: 100%;
-    max-width: 700px;
-    height: auto;
-    aspect-ratio: 3 / 2;
-    object-fit: cover;
-}
-
-/* immagine dell' index */
-.index-img {
+/* immagine della singola pagina location e dell'index */
+.location-img, .index-img {
     display: block;
     width: 100%;
     max-width: 700px;
@@ -346,6 +332,8 @@ h1, h2, h3, h4 {
 h1 {
     font-size: 2.5rem;
     font-weight: bold;
+    padding-top: 2rem;
+    text-align: center;
 }
 
 h2 {
@@ -1371,16 +1359,6 @@ body.theme-future a:not(.nav-link):not(.dropdown-item):not(.btn):not(.navbar-bra
     text-underline-offset: 3px;
 }
 
-@media (max-width: 575px) {
-    body.future .timeline-card {
-        padding: 1.5rem;
-    }
-
-    body.future .node-label {
-        font-size: 0.8rem;
-    }
-}
-
 body.theme-future .btn-audience,
 body.theme-future #btn-tell-less,
 body.theme-future #btn-tell-more,
@@ -1568,12 +1546,13 @@ body div:has(> .catalog-img) .catalog-img,
 
 /* --- STILE SEZIONE METADATI --- */
 .metadata-box {
-    max-width: 700px;
-    margin: 2rem auto;
-    padding: 1.5rem 2rem;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0;
+    padding: 2rem !important; /* Spazio interno generoso in modo che il testo non tocchi i bordi del box */
     background-color: var(--timeline-card-bg);
     border: 1px solid var(--rule-color, var(--text-color));
-    border-radius: var(--btn-radius, 4px);
+    border-radius: 0 !important; /* Rimuove qualsiasi arrotondamento */
 }
 
 .metadata-box h3 {
@@ -1616,21 +1595,13 @@ body.theme-renaissance .metadata-box {
     background-image: radial-gradient(ellipse at center, #FBF7EF 55%, #EFE4CC 100%);
     border-radius: 0;
 }
+
 /* Correzione definitiva per la metadata-box nel tema Future */
 body.theme-future .metadata-box {
     border-radius: 12px !important; /* Sostituisce il 999px ereditato dai bottoni */
     padding-top: 2.2rem !important;  /* Dà spazio al titolo per non toccare il bordo curvo */
     height: auto !important;
     overflow: visible !important;
-}
-
-/* Pulizia della metadata-box (senza border-radius ereditato) e aggiunta di un buon padding interno */
-.metadata-box {
-    width: 100% !important;
-    max-width: 100% !important;
-    margin: 0;
-    padding: 2rem !important; /* Spazio interno generoso in modo che il testo non tocchi i bordi del box */
-    border-radius: 0 !important; /* Rimuove qualsiasi arrotondamento */
 }
 
 /* Gestione della mappa affiancata con corretta spaziatura */
@@ -1759,5 +1730,45 @@ body.theme-future .text-scroll-box {
 
     .text-scroll-box {
         height: 420px;
+    }
+}
+
+/* Colonne del footer più compatte e allineate tra 576px e 991.98px */
+@media (min-width: 576px) and (max-width: 991.98px) {
+    footer {
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+    }
+
+    footer .row {
+        --bs-gutter-x: 0.75rem;
+    }
+
+    footer .row > div:not(:first-child) {
+        padding-left: 0.5rem;
+    }
+
+    footer p,
+    footer ul {
+        padding-left: 0.25rem;
+        padding-right: 0.25rem;
+        font-size: 0.85rem;
+    }
+
+    footer h5,
+    footer .same {
+        font-size: 1rem;
+    }
+
+    footer a {
+        font-size: 0.85rem;
+    }
+}
+
+/* Sotto i 768px: allinea al centro le colonne flex del footer */
+@media (max-width: 767.98px) {
+    footer .d-flex.flex-column {
+        align-items: center;
+        text-align: center;
     }
 }
