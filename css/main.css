@@ -2,8 +2,8 @@
 @import url("https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&display=swap");
 @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=IM+Fell+English:ital@0;1&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=UnifrakturMaguntia&display=swap');
-/* font del tema newspaper: titoli (Playfair), testo (Tinos = Times New Roman), testata gotica (UnifrakturCook), occhielli (Oswald) */
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=UnifrakturCook:wght@700&family=Oswald:wght@400;500;600&display=swap');
+/* font del tema newspaper: titoli (Playfair), testo (Tinos = Times New Roman), testata gotica (UnifrakturCook), occhielli (Oswald), sottotitoli (Libre Franklin = Franklin Gothic) */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=UnifrakturCook:wght@700&family=Oswald:wght@400;500;600&family=Libre+Franklin:wght@500;600;700;800&display=swap');
 
 
 /* TEMA 1 = DEFAULT */
@@ -127,6 +127,7 @@ body.theme-newspaper {
     --rule-color: #121212; /* filetti */
     --masthead-font: "UnifrakturCook", "Times New Roman", serif; /* testata gotica alla Telegraph */
     --label-font: "Oswald", "Arial Narrow", sans-serif; /* occhielli e sezioni */
+    --subhead-font: "Libre Franklin", "Franklin Gothic Medium", "Arial Narrow", sans-serif; /* sottotitoli blu (stile sommario) */
 
     /* timeline: filetti d'inchiostro e richiami rossi */
     --timeline-line-color: #121212;
@@ -926,9 +927,32 @@ body.theme-newspaper h2 {
     padding-right: 0;
 }
 
+/* sottotitoli blu: grotesque dritto alla Franklin Gothic, come i sommari dei quotidiani */
 body.theme-newspaper h3 {
-    font-style: italic;
+    font-family: var(--subhead-font);
+    font-style: normal;
     font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+}
+
+body.theme-newspaper .metadata-box h3,
+body.theme-newspaper .text-scroll-box #location-text-title {
+    font-family: var(--subhead-font);
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+}
+
+/* titolo dell'hero in negativo (carta su blu notte) per renderlo leggibile */
+body.theme-newspaper header.hero-section .hero-title {
+    color: var(--bg-color);
+}
+
+/* evidenziazione del testo rosso "breaking news" */
+body.theme-newspaper ::selection {
+    background-color: var(--accent-color);
+    color: #FFFFFF;
 }
 
 body.theme-newspaper p {
