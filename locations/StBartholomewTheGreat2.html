@@ -12,7 +12,6 @@
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
     </head>
     <body>
-        <!-- NAVBAR -->
         <nav class="navbar navbar-expand-sm">
             <div class="container-fluid">
                 <a class="navbar-brand" href="../index.html">
@@ -53,65 +52,43 @@
                 </div>
             </div>
         </nav>
-
-        <!-- LOCATION PAGE -->
         <main data-film-id="1" data-text-id="1">
-            <!-- Title -->
             <h1>St Bartholomew The Great</h1>
 
             <section class="location-container">
-                
-                <!-- Location photo -->
                 <!--Provider of the photo: https://www.visitlondon.com/-->
                 <div class="photo-text-row">
                     <div class="photo-box">
                         <img class="location-img" src="../imgs/StBartholomewTheGreat.jpg" alt="Photo">
                     </div>
-
-                    <!-- Box text for the fetch -->
                     <div class="text-scroll-box">
-                        <!-- Name of the Location -->
                         <h3 id="location-text-title"></h3>
-
-                        <!-- Audience buttons -->
                         <div class="audience-buttons">
                             <button type="button" class="btn-audience" data-audience="child" aria-pressed="false">Child</button>
                             <button type="button" class="btn-audience active" data-audience="adult" aria-pressed="true">Adult</button>
                             <button type="button" class="btn-audience" data-audience="expert" aria-pressed="false">Expert</button>
                         </div>
-
-                        <!-- box container for JS (scrollable) -->
                         <div id="text-container"></div>
-
-                        <!-- Text length buttons -->
                         <div class="length-buttons">
                             <button type="button" id="btn-tell-less">Tell me less</button>
                             <button type="button" id="btn-tell-more">Tell me more</button>
                         </div>
                     </div>
                 </div>
-
-                <!-- GRIGLIA: Metadati a sinistra e Mappa a destra -->
                 <div class="row align-items-center my-4">
-                    <!-- Colonna Sinistra: Metadata + YouTube -->
                     <div class="col-lg-6">
                         <div class="metadata-box">
                             <h3>Film Metadata</h3>
                             <ul id="metadata-list">
-                                <!-- Dinamico via JS -->
                             </ul>
                         </div>
                     </div>
-
-                    <!-- Colonna Destra: Mappa -->
                     <div class="col-lg-6">
                         <div class="map-box">
                         <iframe src="https://www.google.com/maps/embed?pb=!4v1790409364456!6m8!1m7!1s4Rr43FsS9UkBoO1ejXCIAw!2m2!1d51.51900771486485!2d-0.09980934940652006!3f136.93062368676712!4f-1.7052254142213314!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                         </div>
                     </div>
                 </div>
-
-                <!-- 5. Link YouTube -->
                 <div class="youtube-box">
                     <a href="https://www.youtube.com/watch?v=WKBI7i8Odpo&list=PL05AMTntk5-uuxOJLbpwqlqh0eO5VYeNU&index=21 ">
                     <button type="button" class="youtube-link">See Robin Hood Prince of Thieves scene </button>
@@ -119,16 +96,12 @@
                 </div>
 
             </section>
-
-            <!-- Location navigation -->
             <nav class="location-navigation">
                 <a id="btn-prev-location" href="../timeTravel.html">&lt;&lt; Back to itinerary</a>
                 <a id="btn-next-location" href="westminster.html">Next location &gt;&gt;</a>
             </nav>
 
         </main>
-
-        <!-- FOOTER -->
         <footer>
             <div class="row">
                 <div class="col-sm-2">
