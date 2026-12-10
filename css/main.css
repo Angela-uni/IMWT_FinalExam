@@ -2,24 +2,24 @@
 @import url("https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&display=swap");
 @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=IM+Fell+English:ital@0;1&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=UnifrakturMaguntia&display=swap');
-/* font del tema newspaper: titoli (Playfair), testo (Tinos = Times New Roman), testata gotica (UnifrakturCook), occhielli (Oswald) */
+/* theme newspaper's fonts: titles (Playfair), text (Tinos = Times New Roman), Gothic headboard (UnifrakturCook), eyelets (Oswald) */
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=UnifrakturCook:wght@700&family=Oswald:wght@400;500;600&display=swap');
 
 
-/* TEMA 1 = DEFAULT */
+/* THEME 1 = DEFAULT */
 :root {
     --bg-color: white;
     --text-color: #1B2A4A;
     --primary-color: #C41C00;
     --secondary-color: #C41C00;
     --font-family: "Goudy Bookletter 1911", serif;
-    --heading-font: "Goudy Bookletter 1911", serif; /* font dei titoli */
-    --accent-color: var(--primary-color); /* modifica come preferisci */
-    --rule-color: var(--text-color); /* modifica come preferisci */
-    --masthead-font: var(--heading-font); /* modifica come preferisci */
-    --label-font: var(--font-family); /* modifica come preferisci */
+    --heading-font: "Goudy Bookletter 1911", serif;
+    --accent-color: var(--primary-color);
+    --rule-color: var(--text-color);
+    --masthead-font: var(--heading-font);
+    --label-font: var(--font-family);
 
-    /* colori della linea del tempo (timeTravel.html) */
+    /* timeline colors (timeTravel.html) */
     --timeline-line-color: #CCCCCC;
     --timeline-progress-color: var(--primary-color);
     --timeline-dot-bg: var(--bg-color);
@@ -27,24 +27,24 @@
     --timeline-card-bg: var(--bg-color);
     --timeline-card-border: var(--primary-color);
 
-    /* bottoni delle pagine location */
+    /* location page buttons */
     --btn-bg: transparent;
     --btn-text: var(--text-color);
     --btn-border: var(--secondary-color);
     --btn-hover-bg: var(--secondary-color);
     --btn-hover-text: var(--bg-color);
-    --btn-accent-bg: var(--secondary-color); /* bottone YouTube (pieno) */
+    --btn-accent-bg: var(--secondary-color); /* YouTube button*/
     --btn-accent-text: var(--bg-color);
     --btn-font: var(--font-family);
     --btn-radius: 4px;
 
-    /* sovrascrittura variabili di Bootstrap */
+    /* overriding Bootstrap variables */
     --bs-body-bg: var(--bg-color);
     --bs-body-color: var(--text-color);
     --bs-body-font-family: var(--font-family);
 }
 
-/* TEMA 1 1910s */
+/* THEME 1 1910s */
 
 body.theme-early1900 {
     --bg-color: white;
@@ -52,33 +52,33 @@ body.theme-early1900 {
     --primary-color: #C41C00;
     --secondary-color: #C41C00;
     --font-family: "Goudy Bookletter 1911", serif;
-    --heading-font: "Goudy Bookletter 1911", serif; /* modifica con quello che preferisci */
-    --accent-color: #C41C00; /* modifica come preferisci */
-    --rule-color: #1B2A4A; /* modifica come preferisci */
-    --masthead-font: "Goudy Bookletter 1911", serif; /* modifica come preferisci */
-    --label-font: "Goudy Bookletter 1911", serif; /* modifica come preferisci */
+    --heading-font: "Goudy Bookletter 1911", serif;
+    --accent-color: #C41C00;
+    --rule-color: #1B2A4A;
+    --masthead-font: "Goudy Bookletter 1911", serif;
+    --label-font: "Goudy Bookletter 1911", serif;
 
-    /* timeline: modifica come preferisci */
-    --timeline-line-color: #D9D9D9; /* modifica come preferisci */
-    --timeline-progress-color: #C41C00; /* modifica come preferisci */
-    --timeline-dot-bg: white; /* modifica come preferisci */
-    --timeline-dot-active: #C41C00; /* modifica come preferisci */
-    --timeline-card-bg: white; /* modifica come preferisci */
-    --timeline-card-border: #1B2A4A; /* modifica come preferisci */
+    /* timeline */
+    --timeline-line-color: #D9D9D9;
+    --timeline-progress-color: #C41C00;
+    --timeline-dot-bg: white;
+    --timeline-dot-active: #C41C00;
+    --timeline-card-bg: white;
+    --timeline-card-border: #1B2A4A;
 
-    /* bottoni: modifica come preferisci */
-    --btn-bg: transparent; /* modifica come preferisci */
-    --btn-text: #1B2A4A; /* modifica come preferisci */
-    --btn-border: #C41C00; /* modifica come preferisci */
-    --btn-hover-bg: #C41C00; /* modifica come preferisci */
-    --btn-hover-text: white; /* modifica come preferisci */
-    --btn-accent-bg: #C41C00; /* modifica come preferisci */
-    --btn-accent-text: white; /* modifica come preferisci */
-    --btn-font: "Goudy Bookletter 1911", serif; /* modifica come preferisci */
-    --btn-radius: 4px; /* modifica come preferisci */
+    /* buttons */
+    --btn-bg: transparent;
+    --btn-text: #1B2A4A;
+    --btn-border: #C41C00;
+    --btn-hover-bg: #C41C00;
+    --btn-hover-text: white;
+    --btn-accent-bg: #C41C00;
+    --btn-accent-text: white;
+    --btn-font: "Goudy Bookletter 1911", serif;
+    --btn-radius: 4px;
 }
 
-/* TEMA 2 = ENGLISH RENAISSANCE */
+/* THEME 2 = ENGLISH RENAISSANCE */
 body.theme-renaissance {
     --bg-color: #F5F0EB;
     --text-color: #1E3A2B;
@@ -86,13 +86,13 @@ body.theme-renaissance {
     --secondary-color: #8B1E26;
     --font-family: "IM Fell English", serif;
     --heading-font: "IM Fell English SC", serif;
-    --ornament-font: "UnifrakturMaguntia", "IM Fell English", serif; /* capilettera e anni */
-    --accent-color: #8B1E26; /* modifica come preferisci */
-    --rule-color: #C5A059; /* modifica come preferisci */
-    --masthead-font: "UnifrakturMaguntia", "IM Fell English", serif; /* modifica come preferisci */
-    --label-font: "IM Fell English SC", serif; /* modifica come preferisci */
+    --ornament-font: "UnifrakturMaguntia", "IM Fell English", serif; /* drop caps and years */
+    --accent-color: #8B1E26;   
+    --rule-color: #C5A059;   
+    --masthead-font: "UnifrakturMaguntia", "IM Fell English", serif;   
+    --label-font: "IM Fell English SC", serif;   
 
-    /* timeline: filetto d'oro e sigilli di ceralacca */
+    /* timeline: gold fillet and wax seals */
     --timeline-line-color: #C5A059;
     --timeline-progress-color: #8B1E26;
     --timeline-dot-bg: #F5F0EB;
@@ -100,7 +100,7 @@ body.theme-renaissance {
     --timeline-card-bg: #FBF7EF;
     --timeline-card-border: #C5A059;
 
-    /* bottoni: pergamena con cornice d'oro, hover bordeaux */
+    /* buttons: parchment with a gold border, burgundy on hover */
     --btn-bg: #FBF7EF;
     --btn-text: #8B1E26;
     --btn-border: #C5A059;
@@ -113,22 +113,22 @@ body.theme-renaissance {
 }
 
 
-/* TEMA 3 = 90-00 NEWSPAPER */
-/* ispirato ai quotidiani inglesi (The Times, The Daily Telegraph, The Guardian):
-   carta di giornale, inchiostro nero, blu notte e rosso come accenti */
+/* THEME 3 = 90-00 NEWSPAPER */
+/* inspired by English newspapers (The Times, The Daily Telegraph, The Guardian):
+newsprint, black ink, with midnight blue and red as accents */
 body.theme-newspaper {
-    --bg-color: #F4EFE4; /* carta di giornale */
-    --text-color: #121212; /* inchiostro (anche sfondo di navbar e footer) */
-    --primary-color: #EDE7DA; /* testo chiaro su navbar e footer */
-    --secondary-color: #052962; /* blu notte del Guardian: link, h3, overlay */
+    --bg-color: #F4EFE4;
+    --text-color: #121212;
+    --primary-color: #EDE7DA;
+    --secondary-color: #052962;
     --font-family: "Tinos", "Times New Roman", serif;
     --heading-font: "Playfair Display", "Times New Roman", serif;
-    --accent-color: #C70000; /* rosso Times / Guardian */
-    --rule-color: #121212; /* filetti */
-    --masthead-font: "UnifrakturCook", "Times New Roman", serif; /* testata gotica alla Telegraph */
-    --label-font: "Oswald", "Arial Narrow", sans-serif; /* occhielli e sezioni */
+    --accent-color: #C70000;
+    --rule-color: #121212;
+    --masthead-font: "UnifrakturCook", "Times New Roman", serif;
+    --label-font: "Oswald", "Arial Narrow", sans-serif;
 
-    /* timeline: filetti d'inchiostro e richiami rossi */
+    /* timeline: ink lines and red accents */
     --timeline-line-color: #121212;
     --timeline-progress-color: #C70000;
     --timeline-dot-bg: #F4EFE4;
@@ -136,7 +136,7 @@ body.theme-newspaper {
     --timeline-card-bg: #FBF8F1;
     --timeline-card-border: #121212;
 
-    /* bottoni: inchiostro su carta, YouTube in rosso */
+    /* buttons: ink on paper, YouTube in red */
     --btn-bg: transparent;
     --btn-text: #121212;
     --btn-border: #121212;
@@ -148,40 +148,40 @@ body.theme-newspaper {
     --btn-radius: 0;
 }
 
-/* TEMA 4 = FUTURE */
+/* THEME 4 = FUTURE */
 body.theme-future {
     --bg-color: #212020;
     --text-color: #F0EEE9;
     --primary-color: black;
     --secondary-color: #696761;
     --font-family: "Inclusive Sans", sans-serif;
-    --heading-font: "Inclusive Sans", sans-serif; /* modifica con quello che preferisci */
-    --accent-color: #F0EEE9; /* modifica come preferisci */
-    --rule-color: #696761; /* modifica come preferisci */
-    --masthead-font: "Inclusive Sans", sans-serif; /* modifica come preferisci */
-    --label-font: "Inclusive Sans", sans-serif; /* modifica come preferisci */
+    --heading-font: "Inclusive Sans", sans-serif;
+    --accent-color: #F0EEE9;
+    --rule-color: #696761;
+    --masthead-font: "Inclusive Sans", sans-serif;
+    --label-font: "Inclusive Sans", sans-serif;
 
-    /* timeline: modifica come preferisci */
-    --timeline-line-color: #696761; /* modifica come preferisci */
-    --timeline-progress-color: #F0EEE9; /* modifica come preferisci */
-    --timeline-dot-bg: #212020; /* modifica come preferisci */
-    --timeline-dot-active: #F0EEE9; /* modifica come preferisci */
-    --timeline-card-bg: #2B2A2A; /* modifica come preferisci */
-    --timeline-card-border: #696761; /* modifica come preferisci */
+    /* timeline */
+    --timeline-line-color: #696761;   
+    --timeline-progress-color: #F0EEE9;   
+    --timeline-dot-bg: #212020;   
+    --timeline-dot-active: #F0EEE9;   
+    --timeline-card-bg: #2B2A2A;   
+    --timeline-card-border: #696761;   
 
-    /* bottoni: modifica come preferisci */
-    --btn-bg: transparent; /* modifica come preferisci */
-    --btn-text: #F0EEE9; /* modifica come preferisci */
-    --btn-border: #696761; /* modifica come preferisci */
-    --btn-hover-bg: #F0EEE9; /* modifica come preferisci */
-    --btn-hover-text: #212020; /* modifica come preferisci */
-    --btn-accent-bg: #F0EEE9; /* modifica come preferisci */
-    --btn-accent-text: #212020; /* modifica come preferisci */
-    --btn-font: "Inclusive Sans", sans-serif; /* modifica come preferisci */
-    --btn-radius: 999px; /* modifica come preferisci */
+    /* buttons */
+    --btn-bg: transparent;
+    --btn-text: #F0EEE9;
+    --btn-border: #696761;
+    --btn-hover-bg: #F0EEE9;
+    --btn-hover-text: #212020;
+    --btn-accent-bg: #F0EEE9;
+    --btn-accent-text: #212020;
+    --btn-font: "Inclusive Sans", sans-serif;
+    --btn-radius: 999px;
 }
 
-/* REGOLE GLOBALI CON LE VARIABILI: ANCORA DA DEFINIRE! */
+/* GLOBAL RULES WITH VARIABLES */
 body {
     background-color: var(--bg-color);
     color: var(--text-color);
@@ -244,7 +244,7 @@ footer a {
     }
 }
 
-/* 1. Link principali della navbar in hover */
+/* Main navbar links on hover */
 .navbar .nav-link:hover,
 .navbar .nav-link:focus,
 .navbar .nav-link.active,
@@ -254,20 +254,20 @@ footer a {
     transition: opacity 0.2s ease-in-out;
 }
 
-/* 2. Voci dei dropdown per i primi 3 temi (usano il text-color in hover) */
+/* Dropdown items for the first 3 themes (use the text-color on hover) */
 body:not(.theme-future) .dropdown-menu .dropdown-item:hover {
     background-color: var(--text-color) !important;
     color: var(--bg-color) !important;
 }
 
-/* 3. Voci dei dropdown specificamente per il tema "Future" (usano il primary-color) */
+/* Dropdown items specifically for the "Future" theme (they use the primary-color) */
 body.theme-future .dropdown-menu .dropdown-item:hover {
     background-color: var(--primary-color) !important;
     color: var(--text-color) !important;
 }
 
 /* IMAGES */
-/* immagini dei cataloghi (lovestories, childhood, timeTravel) */
+/* catalogues (lovestories, childhood, timeTravel) */
 .catalog-img {
     display: block;
     width: 100%;
@@ -277,7 +277,7 @@ body.theme-future .dropdown-menu .dropdown-item:hover {
     object-fit: cover;
 }
 
-/* immagine della singola pagina location e dell'index */
+/* location and index */
 .location-img, .index-img {
     display: block;
     width: 100%;
@@ -287,7 +287,7 @@ body.theme-future .dropdown-menu .dropdown-item:hover {
     object-fit: cover;
 }
 
-/* foto dei membri del team (about) */
+/* team */
 .team-img {
     display: block;
     width: 100%;
@@ -299,18 +299,17 @@ body.theme-future .dropdown-menu .dropdown-item:hover {
     margin-right: auto;
 }
 
-/* Immagini della pagina documentazione (wireframes) */
+/* documentation */
 .documentation-img {
     display: block;
     width: 100%;
     height: auto;
-    max-height: 350px; /* Evita che diventino troppo alte */
-    object-fit: contain; /* Mantiene l'intera forma originale senza tagliarla */
+    max-height: 350px;
+    object-fit: contain;
     margin-left: auto;
     margin-right: auto;
 }
 
-/* Stile delle didascalie coerente con il tema */
 .doc-caption {
     font-family: var(--font-family);
     font-size: 0.9rem;
@@ -319,7 +318,7 @@ body.theme-future .dropdown-menu .dropdown-item:hover {
     text-align: center;
 }
 
-/* TITOLI */
+/* Titles */
 
 h1, h2, h3, h4 {
     color: var(--text-color);
@@ -364,7 +363,7 @@ p, ul {
     padding-right: 3em;
 }
 
-/* --- ANIMAZIONI SEMPLICI PER L'HEADER --- */
+/* INDEX ANIMATIONS */
 
 @keyframes fadeInDown {
     from {
@@ -388,7 +387,7 @@ p, ul {
     }
 }
 
-/* Header a tutto schermo con immagine di sfondo e overlay colorato */
+/* Index header image */
 header.hero-section {
     position: relative;
     width: 100%;
@@ -407,7 +406,7 @@ header.hero-section {
     overflow: hidden;
 }
 
-/* Overlay colorato basato sulla variabile del tema (--secondary-color) */
+/* Colored overlay based on the theme variable (--secondary-color) */
 header.hero-section .hero-overlay {
     position: absolute;
     top: 0;
@@ -419,7 +418,7 @@ header.hero-section .hero-overlay {
     z-index: 1;
 }
 
-/* Contenitore del titolo al centro */
+/* Title container in the center*/
 header.hero-section .hero-content {
     position: relative;
     z-index: 2;
@@ -430,7 +429,7 @@ header.hero-section .hero-content {
     margin-bottom: 2rem;
 }
 
-/* Titolo: appare scendendo dall'alto */
+/* Title: appears while descending from above */
 header.hero-section .hero-title {
     color: var(--text-color);
     font-size: 4rem;
@@ -442,7 +441,7 @@ header.hero-section .hero-title {
     animation: fadeInDown 1s ease forwards;
 }
 
-/* Bottone: appare salendo dal basso, con un piccolo ritardo (0.3s) */
+/* Button: appears by rising from below, with a slight delay (0.3s) */
 header.hero-section .hero-footer {
     position: relative;
     z-index: 2;
@@ -451,7 +450,6 @@ header.hero-section .hero-footer {
     animation: fadeInUp 1s ease 0.3s forwards;
 }
 
-/* Stile del bottone coerente con i temi */
 header.hero-section .btn {
     color: var(--bg-color);
     border-color: var(--bg-color);
@@ -463,7 +461,7 @@ header.hero-section .btn:hover {
     color: var(--secondary-color);
 }
 
-/* --- ANIMAZIONI A INCROCIO CON SCROLL (PIÙ LENTE E FLUIDE) --- */
+/* CROSS-OVER ANIMATIONS WITH SCROLL */
 @keyframes narrativeSlideLeft {
     from {
         opacity: 0;
@@ -497,13 +495,12 @@ header.hero-section .btn:hover {
     }
 }
 
-/* Stato iniziale */
+/* Initial state */
 .narrative-row-left,
 .narrative-row-right {
     opacity: 0;
 }
 
-/* Durata portata a 1.6 secondi per un movimento molto più morbido e lento */
 .narrative-row-left.animate {
     animation: narrativeSlideLeft 1.6s ease forwards;
 }
@@ -512,18 +509,16 @@ header.hero-section .btn:hover {
     animation: narrativeSlideRight 1.6s ease forwards;
 }
 
-/* Stato iniziale del contenuto */
+/* Initial state of the content */
 .narrative-content {
     opacity: 0;
 }
 
-/* Durata di 1.2 secondi e ritardo aumentato a 0.6s per far seguire il testo fluidamente */
 .narrative-row-left.animate .narrative-content,
 .narrative-row-right.animate .narrative-content {
     animation: contentFadeIn 1.2s ease 0.6s forwards; 
 }
 
-/* --- LINEA DI SEPARAZIONE TRA LE NARRATIVES --- */
 .narrative-divider {
     border: none;
     height: 2px;
@@ -535,8 +530,7 @@ header.hero-section .btn:hover {
 }
 
 
-/* --- LINEA DEL TEMPO (timeTravel.html) --- */
-/* stile base comune a tutti i temi: i colori arrivano dalle variabili --timeline-* */
+/* TIMELINE (timeTravel.html) */
 .timeline-wrapper {
     max-width: 900px;
     margin-left: auto;
@@ -549,10 +543,10 @@ header.hero-section .btn:hover {
     padding: 1rem 0;
 }
 
-/* la linea va dal centro del primo nodo (10%) al centro dell'ultimo (90%) */
+/* The line runs from the center of the first node (10%) to the center of the last one (90%) */
 .timeline-line {
     position: absolute;
-    top: calc(1rem + 9px); /* padding del container + metà del pallino */
+    top: calc(1rem + 9px); /* container padding + half of the dot */
     left: 10%;
     right: 10%;
     height: 3px;
@@ -561,7 +555,7 @@ header.hero-section .btn:hover {
     z-index: 0;
 }
 
-/* la larghezza viene impostata dal JS (selectStep) */
+/* The width is set by the JS (selectStep) */
 .timeline-progress {
     width: 0;
     height: 100%;
@@ -620,7 +614,7 @@ header.hero-section .btn:hover {
     color: var(--timeline-progress-color);
 }
 
-/* card con il testo dell'epoca selezionata (opacity/transform animati dal JS) */
+/* card containing text from the selected era (opacity/transform animated via JS) */
 .timeline-card {
     position: relative;
     max-width: 650px;
@@ -633,7 +627,7 @@ header.hero-section .btn:hover {
     transition: opacity 0.3s ease, transform 0.3s ease;
 }
 
-/* selettori dentro .timeline-card per non toccare le .card di Bootstrap (about.html) */
+/* selectors inside .timeline-card so as not to affect Bootstrap's .card elements (about.html) */
 .timeline-card .card-year {
     display: block;
     font-size: 0.9rem;
@@ -665,7 +659,7 @@ header.hero-section .btn:hover {
 
 
 /* ============================================================
-   TEMA 2 = ENGLISH RENAISSANCE: DETTAGLI E DECORAZIONI
+   TEMA 2 = ENGLISH RENAISSANCE: DETAILS AND DECORATIONS
    ============================================================ */
 body.theme-renaissance {
     background-image:
@@ -886,7 +880,7 @@ body.theme-renaissance .youtube-link:focus-visible {
 
 
 /* ============================================================
-   TEMA 3 = 90-00 NEWSPAPER: DETTAGLI
+   TEMA 3 = 90-00 NEWSPAPER: DETAILS
    ============================================================ */
 body.theme-newspaper .navbar {
     border-bottom: 5px double var(--bg-color);
@@ -1144,7 +1138,7 @@ body.theme-newspaper .youtube-link:focus-visible {
 
 
 /* ============================================================
-   TEMA 1 = EARLY 1900s: DETTAGLI E DECORAZIONI
+   TEMA 1 = EARLY 1900s: DETAILS AND DECORATIONS
    ============================================================ */
 body.theme-early1900 .navbar {
     border-bottom: 3px solid var(--primary-color);
@@ -1343,7 +1337,7 @@ body.theme-early1900 .youtube-link:focus-visible {
 }
 
 /* ============================================================
-   TEMA 4 = FUTURE: DETTAGLI E DECORAZIONI
+   TEMA 4 = FUTURE: DETAILS AND DECORATIONS
    ============================================================ */
 
 body.theme-future h2 {
@@ -1379,7 +1373,7 @@ body.theme-future .youtube-link:focus-visible {
     filter: none;
 }
 
-/* --- BOTTONI DELLE PAGINE LOCATION --- */
+/* LOCATIONS BUTTONS */
 .btn-audience,
 #btn-tell-less,
 #btn-tell-more,
@@ -1446,7 +1440,7 @@ body.theme-future .youtube-link:focus-visible {
     transform: translateY(-1px);
 }
 
-/* Previous / Next location: sono link <a> con lo stesso aspetto dei bottoni */
+/* Previous / Next location: they are <a> links that look like buttons */
 #btn-prev-location,
 #btn-next-location,
 #btn-prev-location:hover,
@@ -1478,7 +1472,7 @@ body.theme-future .youtube-link:focus-visible {
     }
 }
 
-/* --- Layout flessibile per i cataloghi con linea coerente con il tema --- */
+/* Flexible layout for catalogs, with a design line consistent with the theme */
 body div:has(> .catalog-img),
 .titololocation {
     display: flex;
@@ -1488,23 +1482,23 @@ body div:has(> .catalog-img),
     gap: 2rem;
     max-width: 1000px;
     margin: 2rem auto;
-    padding: 0 2rem 2rem 2rem; /* Spaziatura inferiore per la linea */
+    padding: 0 2rem 2rem 2rem; /* Bottom spacing for the line */
     border-bottom: 2px solid var(--secondary-color);
 }
 
-/* Adattamento per il tema English Renaissance (linea doppia) */
+/* Adaptation for the English Renaissance theme (double line) */
 body.theme-renaissance div:has(> .catalog-img),
 body.theme-renaissance .titololocation {
     border-bottom: 3px double var(--primary-color);
 }
 
-/* Adattamento per il tema 90s-00s Newspaper (linea doppia inchiostro) */
+/* Adaptation for the 90s-00s Newspaper theme (double-ink line style) */
 body.theme-newspaper div:has(> .catalog-img),
 body.theme-newspaper .titololocation {
     border-bottom: 5px double var(--rule-color);
 }
 
-/* Sistemazione del titolo e dell'immagine */
+/* Adjusting the title and image */
 body div:has(> .catalog-img) h3,
 .titololocation h3 {
     margin: 0;
@@ -1519,7 +1513,6 @@ body div:has(> .catalog-img) .catalog-img,
     margin: 0;
 }
 
-/* Responsive per dispositivi mobili */
 @media (max-width: 768px) {
     body div:has(> .catalog-img),
     .titololocation {
@@ -1535,7 +1528,7 @@ body div:has(> .catalog-img) .catalog-img,
     }
 }
 
-/* Assicura che la sezione principale delle location abbia un margine/padding di sicurezza dai bordi dello schermo */
+/* Ensure that the main section for the locations has a safe margin/padding from the edges of the screen */
 .location-container {
     padding-left: 2rem;
     padding-right: 2rem;
@@ -1544,15 +1537,15 @@ body div:has(> .catalog-img) .catalog-img,
     margin-right: auto;
 }
 
-/* --- STILE SEZIONE METADATI --- */
+/* METADATA SECTION */
 .metadata-box {
     width: 100% !important;
     max-width: 100% !important;
     margin: 0;
-    padding: 2rem !important; /* Spazio interno generoso in modo che il testo non tocchi i bordi del box */
+    padding: 2rem !important;
     background-color: var(--timeline-card-bg);
     border: 1px solid var(--rule-color, var(--text-color));
-    border-radius: 0 !important; /* Rimuove qualsiasi arrotondamento */
+    border-radius: 0 !important;
 }
 
 .metadata-box h3 {
@@ -1582,29 +1575,29 @@ body div:has(> .catalog-img) .catalog-img,
     border-bottom: none;
 }
 
-/* Adattamento specifico per il tema Newspaper */
+/* Specific adaptation for the Newspaper theme */
 body.theme-newspaper .metadata-box {
     border: 1px solid var(--rule-color);
     border-top: 4px double var(--rule-color);
     box-shadow: 2px 2px 0 rgba(18, 18, 18, 0.1);
 }
 
-/* Adattamento specifico per il tema Renaissance */
+/* Specific adaptation for the Renaissance theme */
 body.theme-renaissance .metadata-box {
     border: 3px double var(--primary-color);
     background-image: radial-gradient(ellipse at center, #FBF7EF 55%, #EFE4CC 100%);
     border-radius: 0;
 }
 
-/* Correzione definitiva per la metadata-box nel tema Future */
+/* Specific adaptation for the Futire theme */
 body.theme-future .metadata-box {
-    border-radius: 12px !important; /* Sostituisce il 999px ereditato dai bottoni */
-    padding-top: 2.2rem !important;  /* Dà spazio al titolo per non toccare il bordo curvo */
+    border-radius: 12px !important;
+    padding-top: 2.2rem !important;
     height: auto !important;
     overflow: visible !important;
 }
 
-/* Gestione della mappa affiancata con corretta spaziatura */
+/* Map next to it */
 .map-box {
     width: 100%;
 }
@@ -1612,10 +1605,10 @@ body.theme-future .metadata-box {
 .map-box iframe {
     width: 100% !important;
     height: 450px;
-    border-radius: 0 !important; /* Anche la mappa senza bordi arrotondati, se preferisci uno stile squadrato */
+    border-radius: 0 !important;
 }
 
-/* --- FOTO + BOX TESTO AFFIANCATI (pagine location) --- */
+/* PHOTO + TEXT BOX SIDE BY SIDE (location pages) */
 .photo-text-row {
     display: flex;
     gap: 2rem;
@@ -1633,7 +1626,7 @@ body.theme-future .metadata-box {
     max-width: 100%;
 }
 
-/* Box di dimensione costante: scorre solo il testo */
+/* Fixed-size box: only the text scrolls */
 .text-scroll-box {
     display: flex;
     flex-direction: column;
@@ -1690,14 +1683,14 @@ body.theme-future .metadata-box {
     line-height: 1.6;
 }
 
-/* Bottone del pubblico selezionato */
+/* Selected audience button */
 .btn-audience.active {
     background-color: var(--btn-hover-bg);
     color: var(--btn-hover-text);
     border-color: var(--btn-hover-bg);
 }
 
-/* Tell me less / more non disponibili (testo short o long) */
+/* "Tell me less" / "Tell me more" unavailable (short or long text) */
 #btn-tell-less:disabled,
 #btn-tell-more:disabled {
     opacity: 0.45;
@@ -1707,7 +1700,7 @@ body.theme-future .metadata-box {
     color: var(--btn-text);
 }
 
-/* Varianti del box testo per tema (come la metadata-box) */
+/* Text box variants by theme (such as the metadata-box) */
 body.theme-newspaper .text-scroll-box {
     border: 1px solid var(--rule-color);
     border-top: 4px double var(--rule-color);
@@ -1733,7 +1726,7 @@ body.theme-future .text-scroll-box {
     }
 }
 
-/* Colonne del footer più compatte e allineate tra 576px e 991.98px */
+/* More compact and aligned footer columns */
 @media (min-width: 576px) and (max-width: 991.98px) {
     footer {
         padding-left: 0.75rem;
@@ -1765,7 +1758,7 @@ body.theme-future .text-scroll-box {
     }
 }
 
-/* Sotto i 768px: allinea al centro le colonne flex del footer */
+/* Below 768px: center-align the footer's flex columns */
 @media (max-width: 767.98px) {
     footer .d-flex.flex-column {
         align-items: center;
