@@ -91,13 +91,13 @@ body.theme-renaissance {
     --secondary-color: #8B1E26;
     --font-family: "IM Fell English", serif;
     --heading-font: "IM Fell English SC", serif;
-    --ornament-font: "UnifrakturMaguntia", "IM Fell English", serif; /* drop caps and years */
+    --ornament-font: "UnifrakturMaguntia", "IM Fell English", serif; 
     --accent-color: #8B1E26;   
     --rule-color: #C5A059;   
     --masthead-font: "UnifrakturMaguntia", "IM Fell English", serif;   
     --label-font: "IM Fell English SC", serif;   
 
-    /* timeline: gold fillet and wax seals */
+    /* timeline */
     --timeline-line-color: #C5A059;
     --timeline-progress-color: #8B1E26;
     --timeline-dot-bg: #F5F0EB;
@@ -105,7 +105,7 @@ body.theme-renaissance {
     --timeline-card-bg: #FBF7EF;
     --timeline-card-border: #C5A059;
 
-    /* buttons: parchment with a gold border, burgundy on hover */
+    /* buttons */
     --btn-bg: #FBF7EF;
     --btn-text: #8B1E26;
     --btn-border: #C5A059;
@@ -194,7 +194,6 @@ body.theme-future {
     --btn-radius: 999px;
 }
 
-/* GLOBAL RULES WITH VARIABLES */
 body {
     background-color: var(--bg-color);
     color: var(--text-color);
@@ -267,13 +266,11 @@ footer a {
     transition: opacity 0.2s ease-in-out;
 }
 
-/* Dropdown items for the first 3 themes (use the text-color on hover) */
 body:not(.theme-future) .dropdown-menu .dropdown-item:hover {
     background-color: var(--text-color) !important;
     color: var(--bg-color) !important;
 }
 
-/* Dropdown items specifically for the "Future" theme (they use the primary-color) */
 body.theme-future .dropdown-menu .dropdown-item:hover {
     background-color: var(--primary-color) !important;
     color: var(--text-color) !important;
@@ -670,9 +667,8 @@ header.hero-section .btn:hover {
     }
 }
 
-
 /* ============================================================
-   TEMA 2 = ENGLISH RENAISSANCE: DETAILS AND DECORATIONS
+   TEMA 1 = RENAISSANCE: DETAILS AND DECORATIONS
    ============================================================ */
 body.theme-renaissance {
     background-image:
@@ -891,9 +887,8 @@ body.theme-renaissance .youtube-link:focus-visible {
     filter: none;
 }
 
-
 /* ============================================================
-   TEMA 3 = 90-00 NEWSPAPER: DETAILS
+   TEMA 2 = NEWSPAPER: DETAILS AND DECORATIONS
    ============================================================ */
 body.theme-newspaper .navbar {
     border-bottom: 5px double var(--bg-color);
@@ -933,7 +928,6 @@ body.theme-newspaper h2 {
     padding-right: 0;
 }
 
-/* sottotitoli blu: grotesque dritto alla Franklin Gothic, come i sommari dei quotidiani */
 body.theme-newspaper h3 {
     font-family: var(--subhead-font);
     font-style: normal;
@@ -950,12 +944,10 @@ body.theme-newspaper .text-scroll-box #location-text-title {
     letter-spacing: 0.01em;
 }
 
-/* titolo dell'hero in negativo (carta su blu notte) per renderlo leggibile */
 body.theme-newspaper header.hero-section .hero-title {
     color: var(--bg-color);
 }
 
-/* evidenziazione del testo rosso "breaking news" */
 body.theme-newspaper ::selection {
     background-color: var(--accent-color);
     color: #FFFFFF;
