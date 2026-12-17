@@ -119,8 +119,6 @@ body.theme-renaissance {
 
 
 /* THEME 3 = 90-00 NEWSPAPER */
-/* inspired by English newspapers (The Times, The Daily Telegraph, The Guardian):
-newsprint, black ink, with midnight blue and red as accents */
 body.theme-newspaper {
     --bg-color: #F4EFE4;
     --text-color: #121212;
@@ -128,20 +126,13 @@ body.theme-newspaper {
     --secondary-color: #052962;
     --font-family: "Tinos", "Times New Roman", serif;
     --heading-font: "Playfair Display", "Times New Roman", serif;
-<<<<<<< HEAD
-    --accent-color: #C70000; /* rosso Times / Guardian */
-    --rule-color: #121212; /* filetti */
-    --masthead-font: "UnifrakturCook", "Times New Roman", serif; /* testata gotica alla Telegraph */
-    --label-font: "Oswald", "Arial Narrow", sans-serif; /* occhielli e sezioni */
-    --subhead-font: "Libre Franklin", "Franklin Gothic Medium", "Arial Narrow", sans-serif; /* sottotitoli blu (stile sommario) */
-=======
-    --accent-color: #C70000;
-    --rule-color: #121212;
-    --masthead-font: "UnifrakturCook", "Times New Roman", serif;
-    --label-font: "Oswald", "Arial Narrow", sans-serif;
->>>>>>> 0e6e46067aeb7244a3c5d393b80991946270109f
+    --accent-color: #C70000; 
+    --rule-color: #121212; 
+    --masthead-font: "UnifrakturCook", "Times New Roman", serif; 
+    --label-font: "Oswald", "Arial Narrow", sans-serif; 
+    --subhead-font: "Libre Franklin", "Franklin Gothic Medium", "Arial Narrow", sans-serif; 
 
-    /* timeline: ink lines and red accents */
+    /* timeline */
     --timeline-line-color: #121212;
     --timeline-progress-color: #C70000;
     --timeline-dot-bg: #F4EFE4;
@@ -149,7 +140,7 @@ body.theme-newspaper {
     --timeline-card-bg: #FBF8F1;
     --timeline-card-border: #121212;
 
-    /* buttons: ink on paper, YouTube in red */
+    /* buttons */
     --btn-bg: transparent;
     --btn-text: #121212;
     --btn-border: #121212;
