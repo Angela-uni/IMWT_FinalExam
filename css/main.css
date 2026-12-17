@@ -2,13 +2,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&display=swap");
 @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=IM+Fell+English:ital@0;1&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=UnifrakturMaguntia&display=swap');
-<<<<<<< HEAD
-/* font del tema newspaper: titoli (Playfair), testo (Tinos = Times New Roman), testata gotica (UnifrakturCook), occhielli (Oswald), sottotitoli (Libre Franklin = Franklin Gothic) */
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=UnifrakturCook:wght@700&family=Oswald:wght@400;500;600&family=Libre+Franklin:wght@500;600;700;800&display=swap');
-=======
-/* theme newspaper's fonts: titles (Playfair), text (Tinos = Times New Roman), Gothic headboard (UnifrakturCook), eyelets (Oswald) */
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=UnifrakturCook:wght@700&family=Oswald:wght@400;500;600&display=swap');
->>>>>>> 0e6e46067aeb7244a3c5d393b80991946270109f
 
 
 /* THEME 1 = DEFAULT */
