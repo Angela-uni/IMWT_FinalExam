@@ -63,68 +63,62 @@ function selectStep(index) {
 // SWITCH THEME
 
 document.addEventListener("DOMContentLoaded", () => {
-    // 1. Recupera il tema salvato nel browser, altrimenti usa quello di default
+    // Retrieve the theme saved in the browser; otherwise, use the default one.
     const savedTheme = localStorage.getItem("selected-theme") || "early1900";
     setTheme(savedTheme);
 
-    // 2. Aggiunge l'evento di click su tutti i link di cambio tema
+    // Add a click event to all theme-switching links
     const themeOptions = document.querySelectorAll(".theme-option");
     
     themeOptions.forEach(option => {
         option.addEventListener("click", (e) => {
-            e.preventDefault(); // Impedisce il comportamento di default del link (#)
+            e.preventDefault(); // Prevents the link's default behavior
             const selectedTheme = option.getAttribute("data-theme");
             setTheme(selectedTheme);
         });
     });
 });
 
-// Funzione principale per cambiare tema
+// Main function for changing the theme
 function setTheme(themeName) {
-    // Rimuove eventuali classi di temi precedenti applicati al body
+    // Removes any previously applied theme classes from the body
     document.body.classList.forEach(className => {
         if (className.startsWith("theme-")) {
             document.body.classList.remove(className);
         }
     });
 
-    // Aggiunge la nuova classe (es. "theme-future")
+    // Adds the new class
     document.body.classList.add(`theme-${themeName}`);
 
-    // Salva la scelta dell'utente per le sessioni/pagine successive
+    // Saves the user's choice for subsequent sessions/pages
     localStorage.setItem("selected-theme", themeName);
 }
 
-// Animazioni homepage
-
+// Homepage animations
 document.addEventListener("DOMContentLoaded", function() {
-    // Seleziona tutte le righe delle narratives
     const narrativeRows = document.querySelectorAll('.narrative-row-left, .narrative-row-right');
 
-    // Configurazione dell'osservatore
     const observerOptions = {
-        root: null, // usa la finestra del browser come viewport
-        threshold: 0.2 // l'animazione parte quando il 20% dell'elemento è visibile sullo schermo
+        root: null, // use the browser window as the viewport
+        threshold: 0.2 // The animation starts when 20% of the element is visible on the screen
     };
 
     const observer = new IntersectionObserver((entries, observer) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
-                // Aggiunge la classe .animate quando l'elemento entra in vista
                 entry.target.classList.add('animate');
-                // Smette di osservare l'elemento una volta animato (così l'animazione avviene una sola volta)
                 observer.unobserve(entry.target);
             }
         });
     }, observerOptions);
-
-    // Dice all'osservatore di controllare ciascuna riga
+    
     narrativeRows.forEach(row => {
         observer.observe(row);
     });
 });
 
-// Fetch per i metadati del film
+// Fetch movie metadata
 document.addEventListener("DOMContentLoaded", () => {
     const metadataList = document.getElementById("metadata-list");
     const mainElement = document.querySelector("main");
@@ -163,7 +157,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 });
 
-// Fetch per i testi delle location (3 pubblici x 3 lunghezze)
+// Fetch location texts (3 public-facing versions x 3 lengths)
 document.addEventListener("DOMContentLoaded", () => {
     const textContainer = document.getElementById("text-container");
     const mainElement = document.querySelector("main");
@@ -178,7 +172,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const audienceButtons = document.querySelectorAll(".btn-audience");
 
     const lengths = ["short", "medium", "long"];
-    // Testo di default: adult - medium
+    // Default text: adult - medium
     let audience = "adult";
     let lengthIndex = 1;
     let currentText = null;
@@ -191,14 +185,14 @@ document.addEventListener("DOMContentLoaded", () => {
         textContainer.appendChild(paragraph);
         textContainer.scrollTop = 0;
 
-        // Bottone del pubblico attivo
+        // Active audience button
         audienceButtons.forEach(button => {
             const isActive = button.dataset.audience === audience;
             button.classList.toggle("active", isActive);
             button.setAttribute("aria-pressed", isActive);
         });
 
-        // Disattiva "less" sul testo short e "more" sul testo long
+        // Disable "less" for short text and "more" for long text
         if (btnLess) btnLess.disabled = lengthIndex === 0;
         if (btnMore) btnMore.disabled = lengthIndex === lengths.length - 1;
     }
@@ -211,7 +205,7 @@ document.addEventListener("DOMContentLoaded", () => {
             return response.json();
         })
         .then(data => {
-            // Cerca per text_id: la stessa location può avere più testi (uno per narrativa/film)
+            // Search by text_id: the same location can have multiple texts (one for each narrative/film)
             currentText = data.find(text => text.text_id === textIdToFind);
 
             if (!currentText) {

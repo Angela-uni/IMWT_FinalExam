@@ -441,13 +441,13 @@ function applyFilters() {
     var currentGroup = L.featureGroup();
 
     locations.forEach(function(item) {
-        // Controlla se rispetta il filtro narrativa
+        // Check whether it complies with the narrative filter
         var matchNarrative = (selectedNarrative === 'all' || item.narratives.includes(selectedNarrative));
         
-        // Controlla se rispetta il filtro film
+        // Check if it meets the film filter criteria
         var matchFilm = (selectedFilm === 'all' || item.films.includes(selectedFilm));
 
-        // Il marker viene mostrato solo se soddisfa entrambi i filtri attivi
+        // The marker is displayed only if it meets both active filters
         if (matchNarrative && matchFilm) {
             item.marker.addTo(map);
             currentGroup.addLayer(item.marker);
@@ -464,5 +464,4 @@ function applyFilters() {
 document.getElementById('narrativeFilter').addEventListener('change', applyFilters);
 document.getElementById('filmFilter').addEventListener('change', applyFilters);
 
-// All'avvio mostra tutto
 applyFilters();
