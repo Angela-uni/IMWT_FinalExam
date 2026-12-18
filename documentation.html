@@ -33,7 +33,7 @@
                         <li class="nav-item dropdown">
                             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Themes</a>
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item theme-option" href="#" data-theme="renaissance">English renaissance</a></li>
+                                <li><a class="dropdown-item theme-option" href="#" data-theme="renaissance">English Renaissance</a></li>
                                 <li><a class="dropdown-item theme-option" href="#" data-theme="early1900">Early 1900s</a></li>
                                 <li><a class="dropdown-item theme-option" href="#" data-theme="newspaper">90s-00s Newspaper</a></li>
                                 <li><a class="dropdown-item theme-option" href="#" data-theme="future">Future</a></li>
@@ -250,18 +250,20 @@
                 locations: <code>alice_antiques.html</code>, <code>bank_of_england.html</code>, <code>buck2.html</code>, <code>buckingham_palace.html</code>, <code>cornhill.html</code>, <code>drapers_hall.html</code>, <code>great_scotland_yard.html</code>, <code>kings_cross_station.html</code>,
                 <code>leadenhall.html</code>, <code>middle_temple_lane.html</code>, <code>minster_court.html</code>, <code>natural_history_museum.html</code>, <code>reform_club.html</code>, <code>st_james_park.html</code>, <code>st_paul.html</code>, <code>trafalgar_square.html</code>, <code>westminster.html</code>.
                 <br>CSS components: theme "Early 1900s", theme "Future", body, navbar, links, footer, titles, subtitles, paragraphs, lists, animations for the Homepage, adjustments for the images of the narratives.
-                <br>JavaScript functions: all the <code>leaflet.js</code> file, script for the animations in the Homepage.
+                <br>JavaScript functions: all the <code>leaflet.js</code> file, script for the animations in the Homepage, the <code>fetch</code> that loads the films' metadata and displays them in the location pages.
+                <br>JSON files: <code>film_metadata.json</code>, with the metadata of the films.
             </li>
             <li><i>Susanna.</i><br>HTML files: <code>timeTravel.html</code>, <code>lovestories.html</code>, <code>disclaimer.html</code>, <code>about.html</code>, <code>8BedaleStreet.html</code>, <code>27StLukeMews.html</code>, <code>187NorthGowerStreet.html</code>, <code>LancasterHouse.html</code>, <code>MontBlanc.html</code>, 
                 <code>OxoGallery.html</code>, <code>RangersHouse.html</code>, <code>StBartholomewTheGreat.html</code>, <code>StBartholomewTheGreat2.html</code>, <code>theTravelBookshop.html</code>, <code>VictoriaAndAlbertMuseum.html</code>.
                 <br>CSS components: theme "English Renaissance", theme "90s-00s Newspaper", images' layout, timeline, cards, buttons.
-                <br>JavaScript functions: everything for the timeline.
+                <br>JavaScript functions: everything for the timeline, the <code>fetch</code> that loads the locations' descriptive texts and displays them in the location pages.
+                <br>JSON files: <code>text_location.json</code>, with the descriptive texts of the locations.
             </li>
         </ul>
         <h2>8. Use of Artificial Intelligence</h2>
         <p>
             The use of AI has been very limited because the scope of the project is to show what we have learned during the course and the aquired skills. For what concerns the code, we used it in the CSS for some measures that were extremely specific (e.g. inside the &ldquo;media" queries) and for minimal suggestions about the aspect ratio.
-            Only two things have been completely made with AI: the locations' texts (but we checked them before the online release) and the images of the two of us in the <a href="about.html" title="About">About</a> page, because we want to protect our privacy in a more playful way.
+            Only three things have been completely made with AI: the locations' texts (but we checked them before the online release), the SVG frame around the images in the English Renaissance theme, and the images of the two of us in the <a href="about.html" title="About">About</a> page, because we want to protect our privacy in a more playful way.
         </p>
         <footer>
             <div class="row">
@@ -277,7 +279,7 @@
                 </div>
                 <div class="col-sm-2 d-flex flex-column">
                     <h5>Themes</h5>
-                    <a class="foolink theme-option" href="#" data-theme="renaissance" title="English renaissance">English renaissance</a>
+                    <a class="foolink theme-option" href="#" data-theme="renaissance" title="English Renaissance">English Renaissance</a>
                     <a class="foolink theme-option" href="#" data-theme="early1900" title="Early 1900s">Early 1900s</a>
                     <a class="foolink theme-option" href="#" data-theme="newspaper" title="90s-00s Newspaper">90s-00s Newspaper</a>
                     <a class="foolink theme-option" href="#" data-theme="future" title="Future">Future</a>
